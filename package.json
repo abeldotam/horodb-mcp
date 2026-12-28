@@ -1,0 +1,38 @@
+{
+  "name": "horodb-mcp",
+  "version": "0.1.0",
+  "mcpName": "net.horodb/horodb",
+  "description": "MCP server for HoroDB, the watch reference catalog: search brands, collections, references, movements and complications with your HoroDB API key.",
+  "type": "module",
+  "bin": {
+    "horodb-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "watches",
+    "horology",
+    "horodb"
+  ],
+  "homepage": "https://horodb.net/api-docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abeldotam/horodb-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abeldotam/horodb-mcp/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "ajv": "^8.17.1"
+  }
+}

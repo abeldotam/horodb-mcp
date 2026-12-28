@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "net.horodb/horodb",
+  "title": "HoroDB",
+  "description": "Watch reference catalog: brands, collections, references, movements and complications, with specs.",
+  "websiteUrl": "https://horodb.net/api-docs",
+  "repository": {
+    "url": "https://github.com/abeldotam/horodb-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "horodb-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "HORODB_API_KEY",
+          "description": "Your HoroDB API key (hdb_live_…). Free plan: 1,000 calls a month, at https://horodb.net/account/usage",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}
